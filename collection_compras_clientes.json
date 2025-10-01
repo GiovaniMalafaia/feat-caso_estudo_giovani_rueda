@@ -1,0 +1,145 @@
+[
+  {
+    "cliente_id": "C1001",
+    "estado": "SP",
+    "produto": {
+      "produto_id": "P2001",
+      "nome": "Livro: Inteligência Artificial",
+      "categoria": "Livro",
+      "preco": 80.00
+    },
+    "quantidade": 2,
+    "valor_total": 160.00,
+    "data_compra": "2025-08-01 10:20:00"
+  },
+  {
+    "cliente_id": "C1002",
+    "estado": "RJ",
+    "produto": {
+      "produto_id": "P2002",
+      "nome": "CD: Rock Clássico",
+      "categoria": "CD",
+      "preco": 40.00
+    },
+    "quantidade": 1,
+    "valor_total": 40.00,
+    "data_compra": "2025-09-15 18:45:00"
+  },
+  {
+    "cliente_id": "C1001",
+    "estado": "SP",
+    "produto": {
+      "produto_id": "P2003",
+      "nome": "Liquidificador Oster",
+      "categoria": "Eletrodoméstico",
+      "preco": 250.00
+    },
+    "quantidade": 1,
+    "valor_total": 250.00,
+    "data_compra": "2025-09-20 15:30:00"
+  },
+  {
+    "cliente_id": "C1003",
+    "estado": "RJ",
+    "produto": {
+      "produto_id": "P2004",
+      "nome": "Air Fryer Mondial",
+      "categoria": "Eletrodoméstico",
+      "preco": 549.00
+    },
+    "quantidade": 1,
+    "valor_total": 549.00,
+    "data_compra": "2025-08-17 12:32:00"
+  },
+  {
+    "cliente_id": "C1004",
+    "estado": "RJ",
+    "produto": {
+      "produto_id": "P2004",
+      "nome": "Air Fryer Mondial",
+      "categoria": "Eletrodoméstico",
+      "preco": 549.00
+    },
+    "quantidade": 2,
+    "valor_total": 1098.00,
+    "data_compra": "2025-08-25 16:45:00"
+  },
+  {
+    "cliente_id": "C1005",
+    "estado": "MG",
+    "produto": {
+      "produto_id": "P2005",
+      "nome": "Livro: Banco de Dados NoSQL",
+      "categoria": "Livro",
+      "preco": 95.00
+    },
+    "quantidade": 1,
+    "valor_total": 95.00,
+    "data_compra": "2025-09-05 09:15:00"
+  },
+  {
+    "cliente_id": "C1006",
+    "estado": "MG",
+    "produto": {
+      "produto_id": "P2002",
+      "nome": "CD: Rock Clássico",
+      "categoria": "CD",
+      "preco": 40.00
+    },
+    "quantidade": 3,
+    "valor_total": 120.00,
+    "data_compra": "2025-09-10 14:50:00"
+  },
+  {
+    "cliente_id": "C1007",
+    "estado": "BA",
+    "produto": {
+      "produto_id": "P2006",
+      "nome": "Livro: Machine Learning Básico",
+      "categoria": "Livro",
+      "preco": 120.00
+    },
+    "quantidade": 1,
+    "valor_total": 120.00,
+    "data_compra": "2025-09-18 11:00:00"
+  },
+  {
+    "cliente_id": "C1002",
+    "estado": "RJ",
+    "produto": {
+      "produto_id": "P2001",
+      "nome": "Livro: Inteligência Artificial",
+      "categoria": "Livro",
+      "preco": 80.00
+    },
+    "quantidade": 1,
+    "valor_total": 80.00,
+    "data_compra": "2025-09-19 20:40:00"
+  },
+  {
+    "cliente_id": "C1008",
+    "estado": "SP",
+    "produto": {
+      "produto_id": "P2007",
+      "nome": "Cafeteira Elétrica",
+      "categoria": "Eletrodoméstico",
+      "preco": 200.00
+    },
+    "quantidade": 1,
+    "valor_total": 200.00,
+    "data_compra": "2025-09-21 08:55:00"
+  },
+  {
+    "cliente_id": "C1009",
+    "estado": "BA",
+    "produto": {
+      "produto_id": "P2002",
+      "nome": "CD: Rock Clássico",
+      "categoria": "CD",
+      "preco": 40.00
+    },
+    "quantidade": 2,
+    "valor_total": 80.00,
+    "data_compra": "2025-09-23 17:25:00"
+  }
+]
